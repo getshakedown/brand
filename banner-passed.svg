@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="Shakedown: Verified. Nothing broke.">
+  <defs>
+    <radialGradient id="g" cx="0.12" cy="0" r="0.9"><stop offset="0" stop-color="#d6fb51" stop-opacity="0.16"/><stop offset="1" stop-color="#d6fb51" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="120" rx="12" fill="#08090a"/>
+  <rect width="900" height="120" rx="12" fill="url(#g)"/>
+  <rect x="0.5" y="0.5" width="899" height="119" rx="11.500" fill="none" stroke="#232528"/>
+  <rect x="0" y="24" width="4" height="72" rx="2" fill="#3fcf8e"/>
+  <g transform="translate(28 26)">
+    <rect width="22" height="22" rx="5.500" fill="#d6fb51"/>
+    <path d="M5.500 13.750c1.760 1.540 3.520 1.540 5.500 0s3.740-1.540 5.500 0M5.500 9.350c1.760 1.540 3.520 1.540 5.500 0s3.740-1.540 5.500 0" fill="none" stroke="#10140a" stroke-width="1.980" stroke-linecap="round"/>
+  </g>
+  <text x="60" y="43" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f2f3f5">Shakedown</text>
+  <text x="162" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.600" fill="#d6fb51">PR VERIFICATION</text>
+  <text x="28" y="84" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#f2f3f5">Verified. Nothing broke.</text>
+  <circle cx="614" cy="60" r="4" fill="#3fcf8e"/>
+  <text x="628" y="65" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8f949c">Every PR gets run, not just read.</text>
+</svg>
